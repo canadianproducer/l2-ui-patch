@@ -11,13 +11,19 @@ which puts the original files back.
 ## How to install
 
 1. Download
-   [l2-ui-patch-setup.zip](https://github.com/canadianproducer/l2-ui-patch/releases/latest/download/l2-ui-patch-setup.zip)
-   and unpack it into any folder you can write to (for example, a new folder on the desktop).
-2. Run `Setup.bat` from that folder. Give it the game folder (the one with the `system` and
-   `.l2nx` folders; you can drag it into the window) and your activation code.
-3. Setup downloads the build made for your game client, checks it, unpacks it next to
-   `Setup.bat` and installs it. From then on start the game with `Play.bat` in the unpacked
-   folder (the launcher does not start a patched client).
+   [l2-ui-patch-setup.zip](https://github.com/canadianproducer/l2-ui-patch/releases/latest/download/l2-ui-patch-setup.zip).
+   You do not have to unpack it: open it and run `Setup.bat` right from the zip (unpacking it
+   into a folder first works too).
+2. Give Setup the game folder (the one with the `system` and `.l2nx` folders; you can drag it
+   into the window) and your activation code.
+3. Setup downloads the build made for your game client, checks it and installs it. The patch
+   goes into the folder `L2 UI Patch` inside the game folder, and the desktop shortcut
+   **L2 UI Patch - Play** starts the game with it (it runs `Play.bat` in that folder; the
+   launcher does not start a patched client).
+
+New versions of the patch go into the same folder, and the shortcut keeps working. To remove
+the patch, run `Uninstall.bat` in that folder: it puts the original files back, removes the
+shortcut and offers to delete the folder.
 
 When the game client is updated, `Play.bat` notices it and offers the build for the new
 version, if there is one already. Your settings are kept.
