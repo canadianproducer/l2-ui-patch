@@ -30,7 +30,8 @@ version, if there is one already. Your settings are kept.
 
 Every time `Play.bat` starts the game it also checks (for at most 3 seconds) whether a newer
 version of the patch is out, and offers it; without a network the game just starts. To turn
-the check off, set `check_updates=0` in `settings.ini`.
+the check off, set `check_updates=0` in `settings.ini`. The patch never closes the game: if an
+open game window holds files the update changes, close the game yourself and press Enter.
 
 Each release here is an encrypted build made for one exact version of the game client
 (the file name says which: `c<client>-s<serial>`). A build is unlocked with an activation
