@@ -10,11 +10,21 @@ which puts the original files back.
 
 ## How to install
 
-Installer coming soon.
+1. Download
+   [l2-ui-patch-setup.zip](https://github.com/canadianproducer/l2-ui-patch/releases/latest/download/l2-ui-patch-setup.zip)
+   and unpack it into any folder you can write to (for example, a new folder on the desktop).
+2. Run `Setup.bat` from that folder. Give it the game folder (the one with the `system` and
+   `.l2nx` folders; you can drag it into the window) and your activation code.
+3. Setup downloads the build made for your game client, checks it, unpacks it next to
+   `Setup.bat` and installs it. From then on start the game with `Play.bat` in the unpacked
+   folder (the launcher does not start a patched client).
+
+When the game client is updated, `Play.bat` notices it and offers the build for the new
+version, if there is one already. Your settings are kept.
 
 Each release here is an encrypted build made for one exact version of the game client
 (the file name says which: `c<client>-s<serial>`). A build is unlocked with an activation
-code.
+code; `Setup.bat` does it for you.
 
 ## Activation code
 
