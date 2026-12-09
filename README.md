@@ -22,6 +22,10 @@ which puts the original files back.
 When the game client is updated, `Play.bat` notices it and offers the build for the new
 version, if there is one already. Your settings are kept.
 
+Every time `Play.bat` starts the game it also checks (for at most 3 seconds) whether a newer
+version of the patch is out, and offers it; without a network the game just starts. To turn
+the check off, set `check_updates=0` in `settings.ini`.
+
 Each release here is an encrypted build made for one exact version of the game client
 (the file name says which: `c<client>-s<serial>`). A build is unlocked with an activation
 code; `Setup.bat` does it for you.
@@ -33,11 +37,11 @@ If you move to another computer, ask for the code to be moved.
 
 ## What is sent to the server
 
-When the installer activates a code, it sends:
+When the installer activates a code, and when `Play.bat` checks for a new version, it sends:
 
 - the activation code;
 - an anonymous hash of the device (a SHA-256 value; no names, no paths, nothing readable);
-- the version of the game client and of the patch.
+- the version of the game client and the version and build id of the patch.
 
 Nothing else is collected or sent.
 
